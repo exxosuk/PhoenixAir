@@ -38,7 +38,7 @@ You can also copy the files by hand: the "Goes in" column says where. The AUTO p
 | ACC\AIRSERVE.ACC | 1.6 | Root of the boot drive | Yes | Shares the ST's drives with your PC, as \\\\PHOENIXAIR\\ATARI |
 | ACC\AIRDISK.ACC | 1.0 | Root of the boot drive | Yes | Picks the floppy images for A: and B: |
 | ACC\AIRAMP.ACC | 1.16 alpha | Root of the boot drive | On a 68000 ST, yes | Music player: MP3, WAV and tracker modules (MOD, XM, S3M, IT and more). A Falcon, a TT or a faster machine can play some of them without the board (its README.TXT says which) |
-| UTIL\AIRUTIL.TOS | 2.7 | Anywhere | Yes | Sets up and checks the board, WiFi, drives and Bluetooth, and flashes its firmware |
+| UTIL\AIRUTIL.TOS | 2.8 | Anywhere | Yes | Sets up and checks the board, WiFi, drives and Bluetooth, and flashes its firmware |
 | UTIL\AIRSHARE.TOS | 2.7 | Anywhere | Yes | Sharing the ST's drives: on or off, which drives, user and password |
 | UTIL\AIRDIAG.TOS | 1.3 | Anywhere, a floppy is fine | No (it says so if there is none) | Writes AIRDIAG.TXT with everything about the machine and the board. Run it after any problem and send me the file |
 | UTIL\AIRZIP.PRG | 1.0 | Anywhere | Yes | ZIP and LZH archives, unpack and pack, and MSA to ST disk images and back |
@@ -48,6 +48,7 @@ You can also copy the files by hand: the "Goes in" column says where. The AUTO p
 | UTIL\CRASH.TOS | 02 | Anywhere | No | Shows what TOS saved about the last crash (the bombs). Run it before a reset |
 | UTIL\AIRFLASH.PRG | 01 | Anywhere | Yes | The older firmware flasher (AIRUTIL's F does the same) |
 | AIRSETUP.TOS | 1.0 | Run it from here | No | The installer above. AIRSETUP.INF is its list of files |
+| MINT\AIRDRIVE.XFS | 0.1 | MiNT's own folder (the one with MINT.CNF) | Yes | Network drives under FreeMiNT: N: and the others set up with AIRSHARE (see below) |
 | MINT\ALTHELP.SYS | 1 | MiNT's own folder (the one with MINT.CNF) | Yes | Alt-Help screenshots under FreeMiNT (see below) |
 
 ACC\AIRAMP has AIRAMP's own notes (README.TXT).
@@ -56,10 +57,10 @@ ACC\AIRAMP has AIRAMP's own notes (README.TXT).
 
 Tested in an emulator with FreeMiNT 1.19 and XaAES, not yet on a real machine:
 
-- Working: AIRSTING and STinG programs, AIRTIME, AIRFLOP with AIRDISK, AIRZIP, AIRSERVE, AIRUTIL, AIRDIAG, AIRSTAT, CRASH and AIRAMP.PRG. Not tried yet under MiNT: AIRSETUP, AIRSHARE, AIRFSEL and AIRFLASH.
+- Working: AIRSTING and STinG programs, network drives with AIRDRIVE.XFS, AIRTIME, AIRFLOP with AIRDISK, AIRZIP, AIRSERVE, AIRUTIL, AIRDIAG, AIRSTAT, CRASH and AIRAMP.PRG. Not tried yet under MiNT: AIRSETUP, AIRSHARE, AIRFSEL and AIRFLASH.
 - AIRSHOT: MiNT takes Alt-Help for itself. Copy MINT\ALTHELP.SYS into MiNT's folder and Alt-Help saves a screenshot as it does under plain TOS.
 - **AIRAMP.ACC is not MiNT compatible for now.** On a 4MB ST it stops XaAES starting its desktop. Run AIRAMP.PRG instead.
-- Network drives (AIRDRIVE) do not work under MiNT yet. AIRDRIVE stands aside when MiNT runs.
+- Network drives: copy MINT\AIRDRIVE.XFS into MiNT's folder. AIRDRIVE.PRG can stay in C:\AUTO for plain TOS, it stands aside when MiNT runs. AIRUTIL shows whether AIRDRIVE.XFS has the drives. The drives set up with AIRSHARE are read when MiNT starts, so after a change restart the machine.
 
 MagiC has not been tried.
 

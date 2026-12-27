@@ -47,7 +47,7 @@ ACC\        To the root of the boot drive:
                         play some files without the board: see
                         ACC\AIRAMP\README.TXT)
 UTIL\       Anywhere:
-  AIRUTIL.TOS   2.7   * set up and check the board, flash firmware
+  AIRUTIL.TOS   2.8   * set up and check the board, flash firmware
   AIRSHARE.TOS  2.7   * sharing on/off, drives, user, password
   AIRDIAG.TOS   1.3     writes AIRDIAG.TXT: run it after any problem
   AIRZIP.PRG    1.0   * ZIP/LZH unpack and pack, MSA <> ST
@@ -56,14 +56,15 @@ UTIL\       Anywhere:
   AIRSTAT.TOS   10    * web proxy timings
   CRASH.TOS     02      what TOS saved about the last crash
   AIRFLASH.PRG  01    * the older firmware flasher
-MINT\
-  ALTHELP.SYS   1     * Alt-Help screenshots under FreeMiNT: copy it
-                        into MiNT's own folder (with MINT.CNF)
+MINT\ (both go in MiNT's own folder, the one with MINT.CNF)
+  AIRDRIVE.XFS  0.1   * network drives (N: and others) under MiNT
+  ALTHELP.SYS   1     * Alt-Help screenshots under FreeMiNT
 
 MINT (tested in an emulator, FreeMiNT 1.19 with XaAES)
 - AIRAMP.ACC is not MiNT compatible for now: on a 4MB ST it stops
   XaAES starting its desktop. Run AIRAMP.PRG instead.
-- Network drives (AIRDRIVE) do not work under MiNT yet.
+- Network drives: copy MINT\AIRDRIVE.XFS into MiNT's folder.
+  AIRDRIVE.PRG can stay in AUTO, it stands aside under MiNT.
 - Most of the rest works: see README.md.
 
 FALCON
