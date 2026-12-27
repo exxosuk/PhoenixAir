@@ -14,9 +14,10 @@ here yet.
 Use at your own risk. They work for me, but they may not work for
 everyone. There is no warranty of any kind.
 
-Licence: free to use, and free to share unchanged with the credit
-kept. No reverse engineering, changing or selling. Any source I
-publish is GPL v3 with credit terms. The full terms are in
+Licence: for private, non-commercial use only. Free to share
+unchanged, with the credit kept. Nothing to be sold. No reverse
+engineering. Anyone who changes or uses any part of it must publish
+the complete source under the same terms. The full terms are in
 LICENSE.TXT.
 
 SETTING UP AN ST
