@@ -12,6 +12,8 @@ These go with Phoenix Air firmware 58. AIRUTIL shows the firmware your board has
 
 **Use at your own risk.** They work for me, but they may not work for everyone. There is no warranty of any kind.
 
+**Licence.** Free to use, and free to share unchanged with the credit kept. No reverse engineering, changing or selling. Any source I publish is GPL v3 with credit terms. The full terms are in [LICENSE.TXT](LICENSE.TXT).
+
 ## Setting up an ST
 
 1. Download everything (the green Code button, then Download ZIP) and unpack it.

@@ -1,0 +1,36 @@
+Phoenix Air programs - licence
+Copyright (C) 2026 exxos - www.exxosforum.co.uk
+
+1. The programs here (the PRG, TOS, TTP, ACC, SYS and INF files) are
+   free to use, on as many machines as you like.
+
+2. You may share them, for free, as long as they are unchanged and this
+   licence and the README go with them. Keep the credit:
+
+     Phoenix Air programs by exxos - www.exxosforum.co.uk
+
+3. You may not:
+   - reverse engineer, disassemble or decompile them, or change or patch
+     them, except as far as the law of your country allows it and does
+     not let a licence forbid it;
+   - sell them, or include them in anything that is sold, without my
+     written permission;
+   - pass them off as your own work.
+
+4. Any source code I publish, now or later, is under the GNU General
+   Public License version 3 or (at your option) any later version, with
+   these added terms, as section 7 of that licence allows: the credit
+   in 2 above must be kept in the source, in the documentation and on
+   any credits screen; changed versions must say they are changed; and
+   anyone who gives out a program that uses any of my source, in part or
+   in full, must publish its complete source under the same licence.
+   That source comes with its own LICENSE file.
+
+5. Other people's work inside these programs keeps its own licence.
+   AIRAMP uses libxmp-lite (MIT licence, the notice is in
+   ACC\AIRAMP\LIBXMP.TXT) and the SoundTracker DSP routines by
+   Simplet / ABSTRACT (free to use with credit).
+
+6. No warranty. The programs are given as they are, without warranty of
+   any kind. You use them at your own risk, and I am not liable for any
+   loss or damage that comes from using them.
